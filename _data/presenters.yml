@@ -18,6 +18,10 @@
   shows: [ELS, NMS]
   image:
 
+- name: "Amanda Ayres"
+  shows: [MMM]
+  image:
+
 - name: "Andy Franklin"
   shows: [BAB, INA]
   image:
@@ -95,7 +99,7 @@
   image: "/assets/images/presenters/emily_guiver.jpg"
 
 - name: "Geoff Motley"
-  shows: [MMM]
+  shows: []
   image: "/assets/images/presenters/geoff_motley.jpg"
 
 - name: "Glyn Williams"
@@ -231,11 +235,15 @@
   image:
 
 - name: "Mike Bayless"
-  shows: [ELS]
+  shows: []
   image: "/assets/images/presenters/mike_bayless.jpg"
 
+- name: "Mike Bayless & Pauline Howe-Davies"
+  shows: [ELS]
+  image: "/assets/images/presenters/mike_&_pauline2.jpg"
+
 - name: "Mike Cannon"
-  shows: [AG6, ELS]
+  shows: [AG6]
   image: "/assets/images/presenters/mike_cannon.jpg"
 
 - name: "Mike Read"
@@ -266,9 +274,9 @@
   shows: []
   image:
 
-- name: "Mike Bayless & Pauline Howe-Davies"
-  shows: []
-  image: "/assets/images/presenters/mike_&_pauline.jpg"
+- name: "Phil Hearne"
+  shows: [ELS]
+  image:
 
 - name: "Rhidian Jones"
   shows: [MMM]
@@ -297,6 +305,10 @@
 - name: "Sheila Docker"
   shows: [MMM, ZBS]
   image: "/assets/images/presenters/sheila_docker.jpeg"
+
+- name: "Si Hacking"
+  shows: [ELS]
+  image:
 
 - name: "Sophia Berman"
   shows: [MMM]
@@ -329,6 +341,10 @@
 - name: "Vicky Everitt"
   shows: [FMT]
   image: "/assets/images/presenters/vicky_everitt.jpg"
+
+- name: "Vicky Weddell"
+  shows: [MMM]
+  image:
 
 - name: "Vonnie Williams & DJ Dan"
   shows: [MMM]
