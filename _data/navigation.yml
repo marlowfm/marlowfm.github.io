@@ -1,5 +1,9 @@
 # main links
 main:
+  - title: "Santa"
+    url: /news/santas-fun-run-2026/
+  - title: "Tiles"
+    url: /tiles/
   - title: "Listen Again"
     url: /listen-again/
   - title: "Hub"
