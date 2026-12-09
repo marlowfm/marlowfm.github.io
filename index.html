@@ -2,8 +2,7 @@
 layout: home
 classes: wide
 header:
-  image: /assets/images/marlow-bridge-1280x178.jpg
-  caption: "Photo credit: [**Ashley Buttle**](https://creativecommons.org/licenses/by/2.0/)"
+  image: /assets/images/marlow_header_1500x240.jpg
 sidebar:
 - text: "<a class='btn btn--success btn--large'
 	onclick='window.open(`/listen-live/`, `marlow-fm-stream`,`width=625,height=250`); return false;'>LISTEN
@@ -19,14 +18,14 @@ sidebar:
 		text-decoration: none;
 	}
 
-	#banner-green>p {
+	#banner-green > p {
 		padding: 1%;
 		background-color: green;
 		font-weight: bold;
 		font-size: 1em;
 	}
 
-	#banner-red>p {
+	#banner-red > p {
 		padding: 1%;
 		background-color: #bc4a3c;
 		font-weight: bold;
@@ -63,7 +62,7 @@ sidebar:
 </style>
 
 <script type="module" defer>
-	import {progURLs} from "/shows.js";
+	import { progURLs } from "/shows.js";
 	let artist = "",
 		title = "",
 		coverArtURL = "";
@@ -72,26 +71,29 @@ sidebar:
 	);
 	eventSource1.onmessage = e => {
 		const data = JSON.parse(e.data);
-		document.querySelector("#current-show").innerHTML = `On now: ${data.currentCode !== "AUT"
+		document.querySelector("#current-show").innerHTML = `On now: ${
+			data.currentCode !== "AUT"
 				? '<a href="' +
-				progURLs[data.currentCode] +
-				'"><strong>' +
-				data.currentShow +
-				"</strong></a>"
+					progURLs[data.currentCode] +
+					'"><strong>' +
+					data.currentShow +
+					"</strong></a>"
 				: "<strong>" + data.currentShow + "</strong>"
-			}${data.currentWith ? " with <strong>" + data.currentWith + "</strong>" : ""
-			}`;
+		}${
+			data.currentWith ? " with <strong>" + data.currentWith + "</strong>" : ""
+		}`;
 		data.currentPublic
 			? (document.querySelector("#current-info").innerHTML = data.currentPublic)
 			: (document.querySelector("#current-info").innerHTML = "");
-		document.querySelector("#next-show").innerHTML = `At ${data.nextStart}: ${data.nextCode !== "AUT"
+		document.querySelector("#next-show").innerHTML = `At ${data.nextStart}: ${
+			data.nextCode !== "AUT"
 				? '<a href="' +
-				progURLs[data.nextCode] +
-				'"><strong>' +
-				data.nextShow +
-				"</strong></a>"
+					progURLs[data.nextCode] +
+					'"><strong>' +
+					data.nextShow +
+					"</strong></a>"
 				: "<strong>" + data.nextShow + "</strong>"
-			}${data.nextWith ? " with <strong>" + data.nextWith + "</strong>" : ""}`;
+		}${data.nextWith ? " with <strong>" + data.nextWith + "</strong>" : ""}`;
 		data.nextPublic
 			? (document.querySelector("#next-info").innerHTML = data.nextPublic)
 			: (document.querySelector("#next-info").innerHTML = "");
